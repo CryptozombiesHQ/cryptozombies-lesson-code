@@ -18,6 +18,10 @@ contract ZombieAttack is ZombieHelper {
       myZombie.level++;
       enemyZombie.lossCount++;
       feedAndMultiply(_zombieId, enemyZombie.dna, "zombie");
+    } else {
+      enemyZombie.winCount++;
+      enemyZombie.level++;
+      myZombie.lossCount++;
     }
   }
 }
